@@ -1,4 +1,4 @@
-The `plugin collection` is only a composite eclipse repotory (for details please look at https://wiki.eclipse.org/Equinox/p2/Composite_Repositories_(new) )
+The `plugin collection` is just a composite eclipse repository (for details please look at https://wiki.eclipse.org/Equinox/p2/Composite_Repositories_(new) )
 
 So it's hust a central installation point for jcup eclipse plugins suitable for elipse marketplace.
 Instead of installing each of those plugins by searching in marketplace for each one the collection can be selected an the wanted products are listed and can be selected.
