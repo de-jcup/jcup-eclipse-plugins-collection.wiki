@@ -4,5 +4,5 @@ So it's just a central installation point for [de-jcup](https://github.com/de-jc
 
 This repository was a result of https://github.com/de-jcup/egradle/issues/334
 
-The bundle will become available at 
+The bundle is available at 
 https://marketplace.eclipse.org/content/jcup-plugins-collection
